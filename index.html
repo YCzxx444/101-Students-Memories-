@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>101 Memories | 每段回忆，都是一个故事</title>
+
+  <!-- 1. 引入 CSS 样式表 -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 2. 引入 Google 字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+</head>
+<body>
+
+  <!-- ==================== 导航栏 Header ==================== -->
+  <header class="navbar">
+    <div class="logo">101 <span>Memories</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#story">我们的故事</a></li>
+        <li><a href="#songkran">泼水节</a></li>
+        <li><a href="#speech">演讲比赛</a></li>
+        <li><a href="#gallery">画廊</a></li>
+        <li><a href="#timeline">时光轴</a></li>
+      </ul>
+    </nav>
+    <!-- 白天/夜晚模式切换按钮 -->
+    <button id="themeToggle" class="theme-btn" aria-label="切换主题">☀️</button>
+  </header>
+
+  <!-- ==================== 1. Hero 英雄区 ==================== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-text fade-in">
+        <span class="badge">📖 翻开回忆画册</span>
+        <h1>101 Memories</h1>
+        <p class="subtitle">Every memory tells a story.</p>
+        <div class="hero-btns">
+          <a href="#story" class="btn btn-primary">探索回忆 ✨</a>
+          <a href="vd 1.mov" class="btn btn-secondary">观看视频 🎥</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual fade-in">
+        <!-- 漂浮可爱装饰要素 -->
+        <div class="deco float-element star-1">⭐</div>
+        <div class="deco float-element heart-1">💖</div>
+        <div class="deco float-element camera-1">📷</div>
+        <div class="deco float-element plane-1">✈️</div>
+        <div class="deco float-element sparkle-1">✨</div>
+
+        <!-- 重叠相片墙（带自动换屏轮播） -->
+        <div class="photo-stack" id="heroPhotoStack">
+          <img src="psj 1.jpg" alt="Memory 1" class="photo photo-1 active">
+          <img src="psj dai.jpg" alt="Memory 2" class="photo photo-2">
+          <img src="psj dai1.jpg" alt="Memory 3" class="photo photo-3">
+        </div>
+      </div>
+    </div>
+    
+    <!-- 底部波浪分隔 -->
+    <div class="wave-divider">
+      <svg data-name="Layer 1" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.11,130.83,121.3,200,115.8,241.09,112.5,281.84,93.5,321.39,56.44Z" class="shape-fill-pastel-yellow"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 2. Our Story 我们的故事 ==================== -->
+  <section id="story" class="section story-section">
+    <div class="container text-center">
+      <div class="section-title scroll-reveal">
+        <h2>Our Story</h2>
+        <p>收藏时光里的每一份欢笑与感动</p>
+      </div>
+      <div class="story-card scroll-reveal">
+        <div class="story-content">
+          <p>时间就像一台温情的相机，帮我们记录下从最初相遇到点滴相伴的 101 个精彩瞬间。这里不只是照片的堆叠，更是我们共同走过的温度与回忆。</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="wave-divider">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V120H0Z" class="shape-fill-blue"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 3. Songkran Festival 泼水节 ==================== -->
+  <section id="songkran" class="section songkran-section">
+    <div class="deco splash-1">💧</div>
+    <div class="deco bubble-1">🫧</div>
+    
+    <div class="container">
+      <div class="section-title text-center scroll-reveal">
+        <h2>Songkran Festival Memories</h2>
+        <p class="section-subtitle">The happiest water fight together.</p>
+      </div>
+      
+      <div class="media-grid scroll-reveal">
+        <div class="card photo-card">
+          <img src="psj 1.jpg" alt="Songkran 1">
+          <div class="card-caption">水花四溅的欢笑</div>
+        </div>
+        <div class="card photo-card">
+          <img src="psj dai.jpg" alt="Songkran 2">
+          <div class="card-caption">清凉夏日的回忆</div>
+        </div>
+        <div class="card video-placeholder-card">
+          <div class="video-preview">
+            <span class="play-icon">▶</span>
+            <p>泼水节精彩集锦</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wave-divider">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.11,130.83,121.3,200,115.8,241.09,112.5,281.84,93.5,321.39,56.44Z" class="shape-fill-pink"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 4. Speech Competition 演讲比赛 ==================== -->
+  <section id="speech" class="section speech-section">
+    <div class="container">
+      <div class="speech-wrapper scroll-reveal">
+        <div class="speech-decorations">
+          <span class="deco trophy">🏆</span>
+          <span class="deco mic">🎙️</span>
+          <span class="deco star">⭐</span>
+        </div>
+        <div class="speech-image">
+          <img src="sp1 (1).jpg" alt="Speech Competition">
+        </div>
+        <div class="speech-text">
+          <h2>Speech Competition</h2>
+          <p class="section-subtitle">Standing confidently on the stage together.</p>
+          <p class="description">站上舞台的时刻，聚光灯下是我们并肩作战的勇气。聚光灯闪烁，每一句自信的表达都定格成了最耀眼的青春徽章。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wave-divider">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V120H0Z" class="shape-fill-purple"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 5. Gallery 故事画廊 ==================== -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-title text-center scroll-reveal">
+        <h2>Photo Gallery</h2>
+        <p>像翻阅拍立得照片一样回忆过往</p>
+      </div>
+
+      <div class="gallery-masonry scroll-reveal">
+        <div class="gallery-item">
+          <img src="meme2.jpeg" alt="Gallery 1">
+        </div>
+        <div class="gallery-item">
+          <img src="meme1.jpeg" alt="Gallery 2">
+        </div>
+        <div class="gallery-item">
+          <img src="rd2.jpeg" alt="Gallery 3">
+        </div>
+        <div class="gallery-item">
+          <img src="dcn.jpg" alt="Gallery 4">
+        </div>
+        <div class="gallery-item">
+          <img src="rd.jpeg" alt="Gallery 5">
+        </div>
+        <div class="gallery-item">
+          <img src="me 1.jpeg" alt="Gallery 6">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. Video Section 视频回忆 ==================== -->
+  <section id="video" class="section video-section">
+    <div class="container text-center">
+      <div class="section-title scroll-reveal">
+        <h2>Video Memories</h2>
+        <p>动态的帧，记录最真实的笑容</p>
+      </div>
+      <div class="video-container scroll-reveal">
+        <video id="mainVideo" poster="https://images.unsplash.com/photo-1518173946687-a4c8a383392e?auto=format&fit=crop&w=1000&q=80">
+          <source src="water.mov" type="video/mp4">
+          您的浏览器不支持 HTML5 视频播放。
+        </video>
+        <button class="custom-play-btn" id="playBtn">▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. Timeline 时间轴 ==================== -->
+  <section id="timeline" class="section timeline-section">
+    <div class="container">
+      <div class="section-title text-center scroll-reveal">
+        <h2>Memory Timeline</h2>
+        <p>沿途散落的成长足迹</p>
+      </div>
+      <div class="timeline-horizontal scroll-reveal">
+        <div class="timeline-item">
+          <div class="timeline-dot">🌱</div>
+          <div class="timeline-content">
+            <h3>First Meeting</h3>
+            <p>故事的开始，腼腆又充满期待的第一次相遇。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">💦</div>
+          <div class="timeline-content">
+            <h3>Songkran Festival</h3>
+            <p>清凉的水花打湿衣角，定格最纯粹的快乐。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🎤</div>
+          <div class="timeline-content">
+            <h3>Speech Competition</h3>
+            <p>克服胆怯，聚光灯下共同迎接喝彩。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">💛</div>
+          <div class="timeline-content">
+            <h3>Happy Moments</h3>
+            <p>101 个记忆拼图，组成最珍贵的我们。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Footer 页脚 ==================== -->
+  <footer class="footer">
+    <div class="container text-center">
+      <div class="footer-decorations">
+        <span>⭐</span> <span>💖</span> <span>✨</span> <span>💖</span> <span>⭐</span>
+      </div>
+      <p class="footer-text">Thank You For Being Part Of Our Story.</p>
+      <p class="copyright">&copy; 2026 101 Memories. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
